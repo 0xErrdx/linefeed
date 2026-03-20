@@ -139,11 +139,11 @@ Si no se proporcionan los argumentos necesarios, el script se cancela con un men
 
 ## Licencia
 
-MIT License - Copyright (c) 2026
+MIT License - Copyright (c) 2026 -
 Este proyecto es de código abierto y está disponible para uso personal y comercial.
 
 ## Autor
 
-Desarrollado por Rodrigo Gonza como herramienta de utilidad para procesamiento de archivos.
+Desarrollado como herramienta de utilidad para procesamiento de archivos.
 
 
